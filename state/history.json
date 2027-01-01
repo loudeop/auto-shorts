@@ -243,5 +243,15 @@
   "date": "2026-12-31",
   "format": "short",
   "title": "The Slimy Worm That Built Modern Subways"
+ },
+ {
+  "date": "2027-01-01",
+  "format": "long",
+  "title": "The Shattered Flask That Refused to Break"
+ },
+ {
+  "date": "2027-01-01",
+  "format": "short",
+  "title": "The 1834 Telegraph Hack That Stole the Stock Market"
  }
 ]
